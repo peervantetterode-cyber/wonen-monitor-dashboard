@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "source_id": "nos",
+    "source_name": "NOS",
+    "source_category": "media",
+    "source_priority": "high",
+    "title": "Twee doden in woning Rotterdam, politie houdt rekening met misdrijf",
+    "url": "https://nos.nl/l/2644845",
+    "summary": "In een woning aan de Gijsinglaan in Rotterdam zijn twee overleden mensen aangetroffen. De politie gaat uit van een misdrijf. De ruime omgeving van het appartementencomplex in stadsdeel Delfshaven is afgezet. De politie zegt in een bericht op sociale media onderzoek te doen. Getuigen worden opgeroepen zich te melden. Volgens de regionale omroep Rijnmond stonden 's nachts tientallen mensen achter het afzetlint. Daarbij liepen de emoties onder de aanwezigen hoog op. Er zou zijn gehuild en geschreeuwd. Om 22.40 uur ontving de politie meldingen van een schietpartij aan de Gijsinglaan. De politie bevestigt aan persbureau ANP dat er inderdaad is geschoten, maar wil nog niet kwijt of het schietincident verband houdt met de aangetroffen lichamen. Ook zegt de politie nog niets over de identiteit van de overleden personen. Beelden van gisteravond laat:",
+    "published_at": "Mon, 21 Dec 2026 03:40:59 +0100",
+    "raw_text": "Twee doden in woning Rotterdam, politie houdt rekening met misdrijf In een woning aan de Gijsinglaan in Rotterdam zijn twee overleden mensen aangetroffen. De politie gaat uit van een misdrijf. De ruime omgeving van het appartementencomplex in stadsdeel Delfshaven is afgezet. De politie zegt in een bericht op sociale media onderzoek te doen. Getuigen worden opgeroepen zich te melden. Volgens de regionale omroep Rijnmond stonden 's nachts tientallen mensen achter het afzetlint. Daarbij liepen de emoties onder de aanwezigen hoog op. Er zou zijn gehuild en geschreeuwd. Om 22.40 uur ontving de politie meldingen van een schietpartij aan de Gijsinglaan. De politie bevestigt aan persbureau ANP dat er inderdaad is geschoten, maar wil nog niet kwijt of het schietincident verband houdt met de aangetroffen lichamen. Ook zegt de politie nog niets over de identiteit van de overleden personen. Beelden van gisteravond laat:",
+    "matched_profiles": [
+      "woningmarkt"
+    ],
+    "matched_angles": [],
+    "score": 13,
+    "labels": [
+      "priority"
+    ],
+    "entity_type": null,
+    "political_context": null
+  }
+]
