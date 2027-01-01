@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "source_id": "nos",
+    "source_name": "NOS",
+    "source_category": "media",
+    "source_priority": "high",
+    "title": "Dode in vakantiewoning Ameland, verdachte opgepakt",
+    "url": "https://nos.nl/l/2646078",
+    "summary": "De politie heeft vanochtend een dode gevonden in een vakantiewoning op Ameland. Een persoon die op dat moment in de woning aanwezig was, is aangehouden. Na een melding van een geweldsincident in het dorp Buren ging de politie naar de vakantiewoning toe. Daar werd de overleden persoon gevonden, schrijft Omrop Fryslân . De politie doet onderzoek naar het incident en heeft de omgeving van de vakantiewoning afgezet.",
+    "published_at": "Fri, 1 Jan 2027 12:07:24 +0100",
+    "raw_text": "Dode in vakantiewoning Ameland, verdachte opgepakt De politie heeft vanochtend een dode gevonden in een vakantiewoning op Ameland. Een persoon die op dat moment in de woning aanwezig was, is aangehouden. Na een melding van een geweldsincident in het dorp Buren ging de politie naar de vakantiewoning toe. Daar werd de overleden persoon gevonden, schrijft Omrop Fryslân . De politie doet onderzoek naar het incident en heeft de omgeving van de vakantiewoning afgezet.",
+    "matched_profiles": [
+      "woningmarkt"
+    ],
+    "matched_angles": [],
+    "score": 13,
+    "labels": [
+      "priority"
+    ],
+    "entity_type": null,
+    "political_context": null
+  }
+]
